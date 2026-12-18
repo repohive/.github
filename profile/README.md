@@ -27,6 +27,7 @@
 | [`repohive/site`](https://github.com/repohive/site) | Public marketing website with interactive Live Hive Codebase visualization and full SEO | [repohive.stashdev.com](https://repohive.stashdev.com) |
 | [`repohive/platform`](https://github.com/repohive/platform) | Logged-in control-plane web app for repo onboarding, live agent runs, approvals, rollbacks, and billing | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
 | [`repohive/docs`](https://github.com/repohive/docs) | Searchable documentation covering architecture, agents, `.agents/` policies, GitHub App setup, and self-hosting | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) |
+| [`repohive/mobile`](https://github.com/repohive/mobile) | Expo + React Native mobile shell for the control plane with zero-flash WebView, persistent auth, and deep linking | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
 
 ## Self-Hosting Quickstart
 
