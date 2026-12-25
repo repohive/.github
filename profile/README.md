@@ -123,7 +123,7 @@ Limits below come from the plan definitions in [`repohive/core`](https://github.
 | Log retention | Depends on workspace plan | 7 days | 30 days | 90 days | 365 days |
 | LLM | Your own key | Your own key | Your own key | Your own key | Your own key |
 
-On Self-Hosted, `SELF_HOSTED=true` turns off Stripe and the Cloud repository, concurrency, sandbox-minute, and bot limits. Console features are resolved from the workspace plan and `REPOHIVE_LICENSE_TIER`: the default `community` tier unlocks the generally available features of Cloud Free and Pro, and `enterprise` unlocks all generally available features.
+On Self-Hosted, `SELF_HOSTED=true` turns off Stripe and the Cloud repository, concurrency, sandbox-minute, and bot limits. Console features on Self-Hosted are unlocked for every generally available feature, including approval gates, so held runs can always be approved or rejected. Beta features stay opt-in unless `REPOHIVE_LICENSE_TIER=enterprise`.
 
 ## Repositories
 
