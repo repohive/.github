@@ -8,13 +8,13 @@
   <p><strong>Autonomous GitHub repository maintenance: triage, fix, review, rebase, and ship on autopilot. Use it as a hosted SaaS or self-host the MIT-licensed stack.</strong></p>
 
   <p>
-    <a href="https://repohive.stashdev.com"><img alt="repohive.stashdev.com" src="https://img.shields.io/badge/repohive.stashdev.com-C23E1B?style=flat-square&logo=googlechrome&logoColor=F7F5F0" /></a>
+    <a href="https://repohive.stashdev.com/?redirect=false"><img alt="repohive.stashdev.com" src="https://img.shields.io/badge/repohive.stashdev.com-C23E1B?style=flat-square&logo=googlechrome&logoColor=F7F5F0" /></a>
     <a href="https://github.com/apps/repohive"><img alt="RepoHive GitHub App" src="https://img.shields.io/badge/GitHub%20App-Install%20RepoHive-181816?style=flat-square&logo=github&logoColor=F7F5F0" /></a>
     <a href="https://github.com/repohive/.github/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-181816?style=flat-square&labelColor=181816" /></a>
   </p>
 
   <p>
-    <a href="https://repohive.stashdev.com">Website</a> &nbsp;•&nbsp;
+    <a href="https://repohive.stashdev.com/?redirect=false">Website</a> &nbsp;•&nbsp;
     <a href="https://repohive.stashdev.com/pricing">Pricing</a> &nbsp;•&nbsp;
     <a href="https://platform.repohive.stashdev.com">Platform</a> &nbsp;•&nbsp;
     <a href="https://docs.repohive.stashdev.com">Docs</a> &nbsp;•&nbsp;
@@ -38,7 +38,7 @@
 
 | | Link | What you'll find |
 | :--- | :--- | :--- |
-| 🌐 | [repohive.stashdev.com](https://repohive.stashdev.com) | Product website, features, and [pricing](https://repohive.stashdev.com/pricing) |
+| 🌐 | [repohive.stashdev.com](https://repohive.stashdev.com/?redirect=false) | Product website, features, and [pricing](https://repohive.stashdev.com/pricing) |
 | 🛠️ | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) | Cloud console: setup wizard, repositories, runs, logs, approvals, rollbacks, and billing |
 | 📚 | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) | [Cloud quickstart](https://docs.repohive.stashdev.com/cloud), [self-hosting](https://docs.repohive.stashdev.com/self-hosting), bots, policies, GitHub App setup, and [plans](https://docs.repohive.stashdev.com/billing-and-entitlements) |
 | 🤖 | [github.com/apps/repohive](https://github.com/apps/repohive) | The hosted RepoHive GitHub App |
@@ -131,7 +131,7 @@ On Self-Hosted, `SELF_HOSTED=true` turns off Stripe and the Cloud repository, co
 | :--- | :--- | :--- |
 | [`repohive/core`](https://github.com/repohive/core) | FastAPI control-plane API, Temporal worker, seven bots, policy runtime, billing and entitlements, and the Docker Compose stack | [platform.repohive.stashdev.com/api/v1/health](https://platform.repohive.stashdev.com/api/v1/health) |
 | [`repohive/platform`](https://github.com/repohive/platform) | Next.js console for workspace setup, repositories, runs, approvals, rollbacks, and billing, plus the `/admin` operator console | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
-| [`repohive/site`](https://github.com/repohive/site) | Public marketing website with the interactive Live Hive Codebase hero, pricing, and contact | [repohive.stashdev.com](https://repohive.stashdev.com) |
+| [`repohive/site`](https://github.com/repohive/site) | Public marketing website with the interactive Live Hive Codebase hero, pricing, and contact | [repohive.stashdev.com](https://repohive.stashdev.com/?redirect=false) |
 | [`repohive/docs`](https://github.com/repohive/docs) | Searchable documentation: quickstart, self-hosting, bots, policies, GitHub App, API reference, and plans | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) |
 | [`repohive/mobile`](https://github.com/repohive/mobile) | Expo and React Native shell for the console with persistent sign-in, deep links, and a typed native bridge | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
 | [`repohive/libs`](https://github.com/repohive/libs) | Private authoring workspace for the shared design tokens, styles, UI components, and release tooling | Private |
