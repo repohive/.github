@@ -39,7 +39,7 @@
 | | Link | What you'll find |
 | :--- | :--- | :--- |
 | 🌐 | [repohive.stashdev.com](https://repohive.stashdev.com/?redirect=false) | Product website, features, and [pricing](https://repohive.stashdev.com/pricing) |
-| 🛠️ | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) | Cloud console: setup wizard, repositories, runs, logs, approvals, rollbacks, and billing |
+| 🛠️ | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) | Cloud console: setup wizard, repositories, runs, live logs, approvals, rollbacks, alerts, schedules, team members, and billing |
 | 📚 | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) | [Cloud quickstart](https://docs.repohive.stashdev.com/cloud), [self-hosting](https://docs.repohive.stashdev.com/self-hosting), bots, policies, GitHub App setup, and [plans](https://docs.repohive.stashdev.com/billing-and-entitlements) |
 | 🤖 | [github.com/apps/repohive](https://github.com/apps/repohive) | The hosted RepoHive GitHub App |
 
@@ -62,7 +62,7 @@
    | `/build` or `/repohive build` | `build` | Issue or pull request |
 
    The setup wizard writes short commands such as `/fix` and also accepts the `/repohive fix` form. A repository whose `.agents/policy.json` lists only `/repohive …` commands accepts only that form. Only people with write, maintain, or admin access to the repository can trigger bots, and which bots run depends on your plan and the repository policy.
-6. **Follow up in the console.** Watch runs and logs under `/dashboard/runs` and `/dashboard/logs`, approve held writes under `/dashboard/approvals`, and undo bot pull requests under `/dashboard/rollbacks`.
+6. **Follow up in the console.** Watch runs and logs under `/dashboard/runs` and `/dashboard/logs`, approve held writes under `/dashboard/approvals`, and undo bot writes under `/dashboard/rollbacks` (close an unmerged PR and delete its branch, open a revert PR for a merged change, or restore the previous policy snapshot). Manage teammates under `/dashboard/team`, Slack or Discord alerts under `/dashboard/alerts`, and cron schedules under `/dashboard/schedules`.
 
 ## Self-Hosting (open source)
 
@@ -130,7 +130,7 @@ On Self-Hosted, `SELF_HOSTED=true` turns off Stripe and the Cloud repository, co
 | Repository | Purpose | Live URL |
 | :--- | :--- | :--- |
 | [`repohive/core`](https://github.com/repohive/core) | FastAPI control-plane API, Temporal worker, seven bots, policy runtime, billing and entitlements, and the Docker Compose stack | [platform.repohive.stashdev.com/api/v1/health](https://platform.repohive.stashdev.com/api/v1/health) |
-| [`repohive/platform`](https://github.com/repohive/platform) | Next.js console for workspace setup, repositories, runs, approvals, rollbacks, and billing, plus the `/admin` operator console | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
+| [`repohive/platform`](https://github.com/repohive/platform) | Next.js console for workspace setup, repositories, runs, approvals, rollbacks, alerts, schedules, team members, settings (custom sandbox runner, SAML SSO & SCIM), and billing, plus the `/admin` operator console | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
 | [`repohive/site`](https://github.com/repohive/site) | Public marketing website with the interactive Live Hive Codebase hero, pricing, and contact | [repohive.stashdev.com](https://repohive.stashdev.com/?redirect=false) |
 | [`repohive/docs`](https://github.com/repohive/docs) | Searchable documentation: quickstart, self-hosting, bots, policies, GitHub App, API reference, and plans | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) |
 | [`repohive/mobile`](https://github.com/repohive/mobile) | Expo and React Native shell for the console with persistent sign-in, deep links, and a typed native bridge | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
