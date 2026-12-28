@@ -81,7 +81,7 @@ cd core
 cp .env.example .env
 ```
 
-Edit `core/.env`. Keep `SELF_HOSTED=true`, set `REPOHIVE_ENV=production` and `DEV_AUTH=false`, and set strong values for `POSTGRES_PASSWORD` and `REPOHIVE_SECRET_KEY`. Point `DASHBOARD_URL`, `API_PUBLIC_URL`, and `CORS_ORIGINS` at your console domain, for example `https://hive.example.com`. GitHub App credentials and LLM keys are entered later in the console, not in `.env`. Optionally set `REPOHIVE_ADMIN_LOGINS` or `REPOHIVE_ADMIN_EMAILS` to grant access to the `/admin` super-admin console.
+Edit `core/.env`. Keep `SELF_HOSTED=true`, set `REPOHIVE_ENV=production` and `DEV_AUTH=false`, and set strong values for `POSTGRES_PASSWORD` and `REPOHIVE_SECRET_KEY`. Point `DASHBOARD_URL`, `API_PUBLIC_URL`, and `CORS_ORIGINS` at your console domain, for example `https://hive.example.com`. GitHub App credentials and LLM keys are entered later in the console, not in `.env`. Optionally set `REPOHIVE_ADMIN_LOGINS` or `REPOHIVE_ADMIN_EMAILS` to grant access to the super-admin console, which is served at the root of the `admin.` host.
 
 ```bash
 # 3. Build the sandbox image, start the stack, and apply migrations (run from core/)
@@ -130,7 +130,7 @@ On Self-Hosted, `SELF_HOSTED=true` turns off Stripe and the Cloud repository, co
 | Repository | Purpose | Live URL |
 | :--- | :--- | :--- |
 | [`repohive/core`](https://github.com/repohive/core) | FastAPI control-plane API, Temporal worker, seven bots, policy runtime, billing and entitlements, and the Docker Compose stack | [platform.repohive.stashdev.com/api/v1/health](https://platform.repohive.stashdev.com/api/v1/health) |
-| [`repohive/platform`](https://github.com/repohive/platform) | Next.js console for workspace setup, repositories, runs, approvals, rollbacks, alerts, schedules, team members, settings (custom sandbox runner, SAML SSO & SCIM), and billing, plus the `/admin` operator console | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
+| [`repohive/platform`](https://github.com/repohive/platform) | Next.js console for workspace setup, repositories, runs, approvals, rollbacks, alerts, schedules, team members, settings (custom sandbox runner, SAML SSO & SCIM), and billing, plus the operator console served at root paths on the `admin.` host | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
 | [`repohive/site`](https://github.com/repohive/site) | Public marketing website with the interactive Live Hive Codebase hero, pricing, and contact | [repohive.stashdev.com](https://repohive.stashdev.com/?redirect=false) |
 | [`repohive/docs`](https://github.com/repohive/docs) | Searchable documentation: quickstart, self-hosting, bots, policies, GitHub App, API reference, and plans | [docs.repohive.stashdev.com](https://docs.repohive.stashdev.com) |
 | [`repohive/mobile`](https://github.com/repohive/mobile) | Expo and React Native shell for the console with persistent sign-in, deep links, and a typed native bridge | [platform.repohive.stashdev.com](https://platform.repohive.stashdev.com) |
